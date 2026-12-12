@@ -1,11 +1,21 @@
+- title: University of Illinois Urbana-Champaign
+  from: Oct. 2026
+  to: Present | Champaign, IL
+  description: 
+              <i>Student Assistant (Part-time)</i><br>
+              * Skills - Multi-view capture, Camera calibration, Scripting <br>
+              • Operate a synchronized 16-GoPro rig for 4D Gaussian Splatting research, recording 40+ calibrated multi-view takes. <br>
+              • Developed an automated exposure and white-balance script to fix underexposure and color shifts across capture environments.
+
 - title: ePropulsion - ADAS Team
   from: Aug. 2022 
-  to: Present | Hong Kong SAR
+  to: Aug. 2026 | Hong Kong SAR
   description: 
               <i>Robotics Engineer</i><br>
               * Skills - ROS2, C++, Python, Sensor fusion, Motion control, System integration <br>
               • Developed ADAS features that integrate to in-house powertrain products, focusing on localization system development and system integration. <br>
-              • Delivered ADAS L1 System to 30+ commercial vessels and customized projects across China, Netherlands, United States, and other regions.
+              • Built IMU/GPS fusion (Madgwick + EKF, ±2° heading, 3 m position), in-field magnetometer calibration, and GPS-denied speed estimation; co-inventor on 3 patents. <br>
+              • Delivered ADAS L1 System to 50+ commercial vessels via OTA updates and customized projects across China, Netherlands, United States, and other regions.
               
 - title: CityU Underwater Robotics Team 
   from: Sep. 2018
