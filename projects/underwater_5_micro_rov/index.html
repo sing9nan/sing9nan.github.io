@@ -1,0 +1,187 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Micro ROV | Wai-Sing (Derek) Ngan </title> <meta name="author" content="Wai-Sing (Derek) Ngan"> <meta name="description" content="A sub-20 cm tethered ROV for drain-pipe inspection, on a single 4×4 cm PCB."> <meta name="keywords" content="robotics, perception, state estimation, sensor fusion, autonomy, underwater robotics"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%F0%9F%A4%96&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://sing9nan.github.io/projects/underwater_5_micro_rov/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Wai-Sing</span> (Derek) Ngan </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">About </a> </li> <li class="nav-item active"> <a class="nav-link" href="/projects/">Projects <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/patents/">Patents </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Micro ROV</h1> <p class="post-description">A sub-20 cm tethered ROV for drain-pipe inspection, on a single 4×4 cm PCB.</p> </header> <article> <p>The Micro ROV was designed for the <a href="https://youtu.be/74NfNVIC7gQ?si=ROAnxh4pmuXip2_a&amp;t=71" rel="external nofollow noopener" target="_blank">drain pipe inspection</a> task at the <a href="https://materovcompetition.org/2019-competition-archive" rel="external nofollow noopener" target="_blank">2019 MATE ROV</a> competition. It has two 25 W thrusters, LEDs and an analog camera, and is tethered to the main ROV for power, commands and video. The embedded system puts an STM32 MCU, motor drivers, a power converter and an RS485 communication circuit on a single PCB smaller than 4 × 4 cm.</p> <div class="row justify-content-sm-center"> <div class="col-sm-8 mt-3 mt-md-0"> <figure> <picture> <img src="/assets/img/rov/micro_rov/micro_rov.png" class="img-fluid rounded z-depth-1" width="100%" height="auto" data-zoomable="" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> </div> <h3 id="electronics">Electronics</h3> <div class="row"> <div class="col-sm mt-3 mt-md-0"> <figure> <picture> <img src="/assets/img/rov/micro_rov/PCB.JPG" class="img-fluid rounded z-depth-1" width="100%" height="auto" data-zoomable="" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> <div class="col-sm mt-3 mt-md-0"> <figure> <picture> <img src="/assets/img/rov/micro_rov/pcb_front.JPG" class="img-fluid rounded z-depth-1" width="100%" height="auto" data-zoomable="" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> <div class="col-sm mt-3 mt-md-0"> <figure> <picture> <img src="/assets/img/rov/micro_rov/pcb_back.JPG" class="img-fluid rounded z-depth-1" width="100%" height="auto" data-zoomable="" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> </div> <div class="caption"> The assembled electronics next to a coin for scale (left), and the control board front and back. </div> <h3 id="design-documents">Design documents</h3> <div class="row"> <div class="col-sm mt-3 mt-md-0"> <figure> <picture> <img src="/assets/img/rov/micro_rov/control_sch.png" class="img-fluid rounded z-depth-1" width="100%" height="auto" data-zoomable="" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> </div> <div class="caption"> Control board schematic. </div> <div class="row"> <div class="col-sm mt-3 mt-md-0"> <figure> <picture> <img src="/assets/img/rov/micro_rov/cam_sch.png" class="img-fluid rounded z-depth-1" width="100%" height="auto" data-zoomable="" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> </div> <div class="caption"> Camera board schematic. </div> <div class="row"> <div class="col-sm mt-3 mt-md-0"> <figure> <picture> <img src="/assets/img/rov/micro_rov/control_pcb.png" class="img-fluid rounded z-depth-1" width="100%" height="auto" data-zoomable="" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> <div class="col-sm mt-3 mt-md-0"> <figure> <picture> <img src="/assets/img/rov/micro_rov/cam_pcb.png" class="img-fluid rounded z-depth-1" width="100%" height="auto" data-zoomable="" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> </div> <div class="caption"> Control board (left) and camera board (right) PCB layouts. </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Wai-Sing (Derek) Ngan. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Last updated: December 12, 2026. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "About",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-projects",
+          title: "Projects",
+          description: "Industry work, graduate projects and underwater robots.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/projects/";
+          },
+        },{id: "nav-patents",
+          title: "Patents",
+          description: "Patents from my ADAS work at ePropulsion.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/patents/";
+          },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "Download the PDF version with the button on the right.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "news-two-patents-on-marine-pose-estimation-cn118168506-and-position-hold-cn119137557-were-published",
+          title: 'Two patents on marine pose estimation (CN118168506) and position hold (CN119137557) were published....',
+          description: "",
+          section: "News",},{id: "news-patent-wo2025166518-on-single-propeller-heading-hold-for-surface-vessels-was-published",
+          title: 'Patent WO2025166518 on single-propeller heading hold for surface vessels was published.',
+          description: "",
+          section: "News",},{id: "news-started-my-meng-in-autonomy-amp-amp-robotics-at-the-university-of-illinois-urbana-champaign",
+          title: 'Started my MEng in Autonomy &amp;amp;amp; Robotics at the University of Illinois Urbana-Champaign....',
+          description: "",
+          section: "News",},{id: "news-started-as-a-student-assistant-on-a-16-gopro-multi-view-capture-rig-for-4d-gaussian-splatting-research-at-uiuc",
+          title: 'Started as a student assistant on a 16-GoPro multi-view capture rig for 4D...',
+          description: "",
+          section: "News",},{id: "news-placed-2nd-of-23-in-the-cs-498-machine-perception-class-kaggle-competition-on-multi-view-3d-semantic-occupancy-prediction-0-704-miou",
+          title: 'Placed 2nd of 23 in the CS 498 – Machine Perception class Kaggle...',
+          description: "",
+          section: "News",},{id: "projects-2017-rov",
+          title: '2017 ROV',
+          description: "High-school ROV that won the MATE Hong Kong regional and qualified for the world championship.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/early_1_rov2017/";
+            },},{id: "projects-2017-vex-robot",
+          title: '2017 VEX Robot',
+          description: "Grabber and elevator robot with an autonomous scoring routine.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/early_2_vex2017/";
+            },},{id: "projects-2016-vex-robot",
+          title: '2016 VEX Robot',
+          description: "Flywheel ball shooter with a lift for raising a partner robot.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/early_3_vex2016/";
+            },},{id: "projects-autonomous-quadrotor-racing",
+          title: 'Autonomous Quadrotor Racing',
+          description: "Autonomous quadrotor racing through gates: plans a fast, collision-free path and tracks it. 30% faster laps than our baseline, flown on real hardware. ECE&amp;nbsp;484 – Principles of Safe Autonomy, UIUC.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/graduate_1_quadrotor_racing/";
+            },},{id: "projects-3d-semantic-occupancy",
+          title: '3D Semantic Occupancy',
+          description: "Predicting a full 3D room from three camera views. 2nd of 23 in class Kaggle (0.704 mIoU). CS&amp;nbsp;498 – Machine Perception, UIUC.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/graduate_2_semantic_occupancy/";
+            },},{id: "projects-off-road-terrain-risk",
+          title: 'Off-Road Terrain Risk',
+          description: "Open-vocabulary hazard detection fused with terrain risk. Zero-shot transfer to RUGD: mIoU&amp;nbsp;53.7%&amp;nbsp;→&amp;nbsp;58.8% vs. SegFormer alone. CS&amp;nbsp;543 – Computer Vision, UIUC.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/graduate_3_terrain_risk/";
+            },},{id: "projects-machine-perception-coursework",
+          title: 'Machine Perception Coursework',
+          description: "LiDAR odometry, 3D object detection, point cloud segmentation, NeRF and diffusion policy. CS&amp;nbsp;498 – Machine Perception, UIUC.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/graduate_4_machine_perception_coursework/";
+            },},{id: "projects-marine-adas-at-epropulsion",
+          title: 'Marine ADAS at ePropulsion',
+          description: "Driver-assistance for electric boat propulsion: localization, sensor calibration and Level 1 ADAS (position hold, heading hold) shipped to 50+ vessels. ePropulsion, 2022 – 2026.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/industry_1_epropulsion_adas/";
+            },},{id: "projects-fronteer-rov",
+          title: 'Fronteer ROV',
+          description: "Modular 6-DoF ROV for the MATE ROV International Competition (2019, 2022).",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/underwater_1_fronteer/";
+            },},{id: "projects-pioneer-auv",
+          title: 'Pioneer AUV',
+          description: "Autonomous underwater vehicle with stereo vision and IMU navigation. IEEE SAUVC (2019, 2022).",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/underwater_2_pioneer/";
+            },},{id: "projects-underwater-flight-controller",
+          title: 'Underwater Flight Controller',
+          description: "Kalman-filter state estimation and PID control on an STM32 RTOS board, validated in Gazebo.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/underwater_3_flight_controller/";
+            },},{id: "projects-open-underwater-research-system",
+          title: 'Open Underwater Research System',
+          description: "Buoyancy-morphing autonomous device for water-column exploration. HK Tech 300 seed fund.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/underwater_4_open_underwater_research_system/";
+            },},{id: "projects-micro-rov",
+          title: 'Micro ROV',
+          description: "A sub-20 cm tethered ROV for drain-pipe inspection, on a single 4×4 cm PCB.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/underwater_5_micro_rov/";
+            },},{id: "projects-modular-electronics-backplane",
+          title: 'Modular Electronics Backplane',
+          description: "Hot-swappable backplane electronics for underwater vehicles, from multi-bus to CAN.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/underwater_6_rov_backplane/";
+            },},{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/assets/pdf/Derek_Ngan_CV.pdf", "_blank");
+        },
+      },{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%64%65%72%65%6B%6E%67%61%6E%39%39@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/sing9nan", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/wai-sing-ngan-135b461b0", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>
