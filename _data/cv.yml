@@ -1,0 +1,113 @@
+cv:
+  name: Wai-Sing (Derek) Ngan
+  email: derekngan99@gmail.com
+  location: Champaign, IL
+  image: ""
+  summary: Robotics engineer focused on perception, state estimation and sensor fusion, with four years of industry experience shipping marine ADAS.
+
+  social_networks:
+    - network: GitHub
+      username: sing9nan
+    - network: LinkedIn
+      username: wai-sing-ngan-135b461b0
+
+  sections:
+    Education:
+      - institution: University of Illinois Urbana-Champaign
+        location: Champaign, IL
+        url: https://autonomy.illinois.edu
+        area: Autonomy & Robotics
+        studyType: MEng
+        start_date: 2026-08
+        end_date: 2027-12 (expected)
+        courses: "CS 498 – Machine Perception, CS 543 – Computer Vision, ECE 484 – Principles of Safe Autonomy"
+
+      - institution: City University of Hong Kong
+        location: Hong Kong SAR
+        url: https://www.ee.cityu.edu.hk/
+        area: Computer & Data Engineering
+        studyType: BEng
+        start_date: 2018-09
+        end_date: 2023-02
+
+    Experience:
+      - company: University of Illinois Urbana-Champaign
+        position: Student Assistant (Part-time)
+        location: Champaign, IL
+        start_date: 2026-10
+        end_date: present
+        highlights:
+          - Operate a synchronized 16-GoPro rig for 4D Gaussian Splatting research, recording 40+ calibrated multi-view takes.
+          - Developed an automated exposure and white-balance script to fix underexposure and color shifts across capture environments.
+
+      - company: ePropulsion
+        position: Robotics Engineer, Advanced Driver Assistance System (ADAS)
+        location: Hong Kong SAR
+        url: https://www.epropulsion.com/
+        start_date: 2022-08
+        end_date: 2026-08
+        highlights:
+          - Built C++ IMU/GPS fusion with Madgwick and Extended Kalman filters, reaching ±2° heading and 3 m position accuracy.
+          - Led design of a user-run, in-field magnetometer calibration with automatic turn detection, RANSAC ellipse fitting for hard/soft-iron correction, and a confidence check.
+          - Traced near-180° heading errors at high power to motor interference, and fit a piecewise-linear model to cancel magnetometer offsets at runtime.
+          - Built a regression model from powertrain data (C++, mlpack) that estimates speed within ±2 knots when GPS is unavailable.
+          - Shipped L1 ADAS (position hold, heading hold, omnidirectional control) to 50+ vessels via OTA updates.
+          - Integrated localization and control in ROS2 on embedded Linux at 50 Hz; co-designed the UART protocol to the VCU, bridging ADAS to the CAN-based HMI and propulsion system.
+          - Developed a C++/Bash event-handling system with structured logging and automatic recovery to speed up field fault diagnosis.
+
+      - company: CityU Underwater Robotics Team
+        position: Electronics Lead (2020–2022), Member (2018–2020)
+        location: Hong Kong SAR
+        url: https://www.ee.cityu.edu.hk/~rovteam/
+        start_date: 2018-09
+        end_date: 2022-08
+        highlights:
+          - Led a 6-member electronics team, overseeing hardware development and system integration for MATE ROV and IEEE SAUVC.
+          - Integrated ROS-based software with embedded controllers and onboard sensors for ROV teleoperation, autonomous behaviors and real-time video.
+
+      - company: Suga International Holdings Limited
+        position: Electronics Engineer Intern
+        location: Hong Kong SAR
+        start_date: 2021-07
+        end_date: 2022-06
+        highlights:
+          - Researched and developed prototype hardware and DSP firmware for a multichannel audio mixing system.
+
+      - company: Aerosim (HK)
+        position: Associate Engineer Intern
+        location: Hong Kong SAR
+        start_date: 2021-07
+        end_date: 2022-06
+        highlights:
+          - Developed custom hardware and firmware for flight simulators, reducing manufacturing cost per unit by 20%.
+
+    Patents:
+      - bullet: "**Method for acquiring pose data of water area carrier and related equipment.** [CN118168506](https://worldwide.espacenet.com/patent/search/family/091353511/publication/CN118168506A?q=CN118168506), published Dec 2024. Co-inventor."
+      - bullet: "**Method for keeping position of water area carrier based on single propeller and related equipment.** [CN119137557](https://worldwide.espacenet.com/patent/search/family/093756086/publication/CN119137557A?q=CN119137557), published Dec 2024. Co-inventor."
+      - bullet: "**Method for realizing direction maintenance of water vehicle on the basis of single propeller, and related device.** [WO2025166518](https://patentscope.wipo.int/search/en/WO2025166518), published Aug 2025. Co-inventor."
+
+    Awards:
+      - title: 2nd of 23, CS 498 – Machine Perception class Kaggle competition
+        date: 2026-12
+        awarder: University of Illinois Urbana-Champaign
+        summary: Multi-view 3D semantic occupancy prediction, 0.704 test mIoU vs 0.651 baseline.
+
+      - title: HK Tech 300 Seed Fund (3rd cohort)
+        date: 2021
+        awarder: City University of Hong Kong
+        url: https://www.cityu.edu.hk/hktech300/start-ups/seed-fund-teams/open-underwater-research-system
+        summary: HKD 100,000 for the Open Underwater Research System start-up project.
+
+    Skills:
+      - name: Programming & Development
+        icon: fa-solid fa-code
+        keywords: "C/C++, Python, Bash, Linux, Git, CMake, GDB"
+      - name: Frameworks & Libraries
+        icon: fa-solid fa-layer-group
+        keywords: "ROS2, PyTorch, OpenCV, NumPy, Eigen, Gazebo"
+      - name: Technical Areas
+        icon: fa-solid fa-robot
+        keywords: "3D Perception, Computer Vision, Deep Learning, SLAM, State Estimation & Sensor Fusion, Sensor Calibration, Robotics System Integration"
+      - name: Embedded & Hardware
+        icon: fa-solid fa-microchip
+        keywords: "CAN, NVIDIA Jetson, Embedded Linux, STM32, RTOS"
