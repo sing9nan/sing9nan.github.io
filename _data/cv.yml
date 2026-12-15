@@ -32,13 +32,13 @@ cv:
 
     Experience:
       - company: University of Illinois Urbana-Champaign
-        position: Student Assistant (Part-time)
+        position: Student Assistant, 4D Gaussian Splatting Research (Part-time)
         location: Champaign, IL
         start_date: 2026-10
         end_date: present
         highlights:
-          - Operate a synchronized 16-GoPro rig for 4D Gaussian Splatting research, recording 40+ calibrated multi-view takes.
-          - Developed an automated exposure and white-balance script to fix underexposure and color shifts across capture environments.
+          - Build multi-view datasets for dynamic-scene reconstruction research with a synchronized 16-GoPro rig (40+ calibrated takes).
+          - Improved dataset quality with an automated exposure and white-balance correction script, fixing underexposure and color shifts.
 
       - company: ePropulsion
         position: Robotics Engineer, Advanced Driver Assistance System (ADAS)

@@ -25,7 +25,7 @@ latest_posts:
 
 I am a robotics engineer focused on **localization and perception**, with four years of experience shipping driver-assistance systems on real vessels.
 
-I am currently pursuing a Master of Engineering in [Autonomy & Robotics](https://autonomy.illinois.edu) at the University of Illinois Urbana-Champaign (expected December 2027). My coursework covers 3D perception, computer vision and safe autonomy. I also work part-time as a student assistant on 4D Gaussian Splatting research, collecting multi-view data and building tools that automate the capture process.
+I am currently pursuing a Master of Engineering in [Autonomy & Robotics](https://autonomy.illinois.edu) at the University of Illinois Urbana-Champaign (expected December 2027). My coursework covers 3D perception, computer vision and safe autonomy. I also work part-time as a student assistant on 4D Gaussian Splatting research, building multi-view datasets for dynamic-scene reconstruction.
 
 Before UIUC, I spent four years as a robotics engineer at [ePropulsion](https://www.epropulsion.com/), building Advanced Driver-Assistance Systems (ADAS) for electric propulsion products. I developed the localization system and sensor calibration, and integrated Level 1 ADAS (position hold, heading hold, omnidirectional control) into products shipped to 50+ vessels. I am a co-inventor on [three patents](/patents/) from this work.
 
