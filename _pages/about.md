@@ -34,7 +34,7 @@ I have been building robots since high school, when our team's ROV won the 2017 
 <div class="mt-4" style="margin-bottom: 2.5rem;">
   <div class="d-flex align-items-center mb-2">
     <img src="{{ '/assets/img/logo/uiuc_logo.png' | relative_url }}" alt="University of Illinois logo" style="height: 32px; width: 48px; object-fit: contain; margin-right: 16px;">
-    <div><b>UIUC</b> · MEng, Autonomy &amp; Robotics · 2027 (expected)</div>
+    <div><b>UIUC</b> · MEng, Autonomy &amp; Robotics · GPA 4.0/4.0 · 2027 (expected)</div>
   </div>
   <div class="d-flex align-items-center">
     <img src="{{ '/assets/img/logo/cityu_logo.png' | relative_url }}" alt="City University of Hong Kong logo" style="height: 32px; width: 48px; object-fit: contain; margin-right: 16px;">

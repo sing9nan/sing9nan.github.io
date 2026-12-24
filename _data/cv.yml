@@ -20,6 +20,7 @@ cv:
         studyType: MEng
         start_date: 2026-08
         end_date: 2027-12 (expected)
+        score: "GPA: 4.0/4.0"
         courses: "CS 498 – Machine Perception, CS 543 – Computer Vision, ECE 484 – Principles of Safe Autonomy"
 
       - institution: City University of Hong Kong
