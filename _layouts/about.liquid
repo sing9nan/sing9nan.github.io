@@ -40,6 +40,25 @@ layout: default
 
     <div class="clearfix">{{ content }}</div>
 
+    <!-- Selected projects -->
+    {% if page.selected_projects %}
+      <h2>
+        <a href="{{ '/projects/' | relative_url }}" style="color: inherit">Selected Projects</a>
+      </h2>
+      <div class="projects">
+        <div class="row row-cols-1 row-cols-md-3">
+          {% for name in page.selected_projects %}
+            {% assign project_path = name | prepend: '_projects/' | append: '.md' %}
+            {% assign project = site.projects | where: 'path', project_path | first %}
+            {% if project %}
+              {% include projects.liquid %}
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+      <p class="mt-3"><a href="{{ '/projects/' | relative_url }}">See all projects</a></p>
+    {% endif %}
+
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
       <h2>

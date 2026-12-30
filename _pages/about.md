@@ -14,8 +14,13 @@ profile:
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
+selected_projects: # project cards shown on the main page, in this order (file names in _projects)
+  - industry_1_epropulsion_adas
+  - graduate_2_semantic_occupancy
+  - graduate_3_terrain_risk
+
 announcements:
-  enabled: true # includes a list of news items
+  enabled: false # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
